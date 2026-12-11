@@ -1,9 +1,26 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/member/2026-09-27-c85b395c-8452-442e-86fe-28effe6f89f5.png",Star Jalsha 720_1280
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/3TXPVSGzx5.png",Star Jalsha 720_1280
-https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Zee_Bangla_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Zee Bangla HD
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Zee_Bangla_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Zee Bangla HD 2
-http://6.6.6.6:8096/emby/videos/76871/live.m3u8?DeviceId=469aec20-3d07-4cba-a556-f90e88fa96a2&MediaSourceId=mediasource_76871&PlaySessionId=48d3ee398ce047928e7f38bfb2cc0321&api_key=87aff77056f64897b45f6270b99b0263&VideoCodec=hevc,h264,av1&AudioCodec=mp3,aac&VideoBitrate=19808000&AudioBitrate=192000&MaxWidth=1920&AudioStreamIndex=1&TranscodingMaxAudioChannels=2&SegmentContainer=ts&MinSegments=1&BreakOnNonKeyFrames=False&SubtitleStreamIndexes=-1&ManifestSubtitles=vtt&h264-profile=high,main,baseline,constrainedbaseline,high10&h264-level=62&hevc-codectag=hvc1,hev1,hevc,hdmv
+
+#EXTINF:-1 tvg-name="Star Jalsha" tvg-logo="https://imglink.cc/cdn/3TXPVSGzx5.png" group-title="IND | Kolkata",Star Jalsha
+http://dvltv.cc/live/DVL6555018/3070837690/449.m3u8
+
+#EXTINF:-1 tvg-name="Star Jalsha" tvg-logo="https://imglink.cc/cdn/3TXPVSGzx5.png" group-title="IND | Kolkata",Star Jalsha (Backup)
+http://dvltv.cc:80/play/IYaYpBTEGPhGnEe4Sg68PIs0352PNjurYMluTw1k54Q/ts
+
+#EXTINF:-1 tvg-name="Zee Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Zee_Bangla_logo.png" group-title="IND | Kolkata",Zee Bangla
+http://dvltv.cc/live/DVL6555018/3070837690/2329.m3u8
+
+#EXTINF:-1 tvg-name="Zee Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Zee_Bangla_logo.png" group-title="IND | Kolkata",Zee Bangla (Backup)
+http://dvltv.cc/live/DVL6555018/3070837690/451.m3u8
+
+#EXTINF:-1 xui-id="135879" tvg-id="SONYAATH.in" tvg-name="Sony Aath" tvg-logo="https://i.postimg.cc/nhymDy5f/Sony-Aath.jpg" group-title="IND | Kolkata",Sony Aath
+http://dvltv.cc/live/DVL6555018/3070837690/135879.m3u8
+
+#EXTINF:-1 xui-id="135879" tvg-id="SONYAATH.in" tvg-name="Sony Aath" tvg-logo="https://i.postimg.cc/nhymDy5f/Sony-Aath.jpg" group-title="IND | Kolkata",Sony Aath (Backup)
+http://dvltv.cc:80/play/IYaYpBTEGPhGnEe4Sg68PIBbp7-YFCf_vlYnrgEevUKwQBUOJNXo5QlSZQEX4GXJ/ts
+
+#EXTINF:-1 xui-id="363" tvg-id="CHANI" tvg-name="CHANNEL I HD" tvg-logo="https://i.postimg.cc/4NFVJ7Qs/Channel-i.jpg" group-title="BD | Bangla",CHANNEL I HD
+http://dvltv.cc/live/DVL6555018/3070837690/363.m3u8
+
+#EXTINF:-1 xui-id="369" tvg-id="NTV1" tvg-name="NTV HD" tvg-logo="https://i.postimg.cc/fRtXkz8P/Ntv.jpg" group-title="BD | Bangla",NTV HD
+http://dvltv.cc:80/play/IYaYpBTEGPhGnEe4Sg68PMFCPSrfdutmbOsXKRSHvao/ts
+
